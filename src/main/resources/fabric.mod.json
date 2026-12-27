@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "convertjs",
+  "version": "1.0.0",
+  "name": "Convert.JS",
+  "icon": "assets/convertjs/icon.png",
+  "description": "Run JavaScript mods without compiling.",
+  "environment": "client",
+  "license": "Apache-2.0",
+  "contact": { "homepage": "https://craftcloudnet.com/convertjs.html" },
+  "entrypoints": { "client": [{ "adapter": "kotlin", "value": "convertjs.ConvertJS" }] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*", "fabric-language-kotlin": "*" }
+}
